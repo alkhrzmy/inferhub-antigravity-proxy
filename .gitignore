@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.log
+
+# Local secrets, TLS private material, and captured payloads — never commit.
+.env
+key.txt
+ca.key
+ca.pem
+server.key
+server.pem
+*.pem
+*.key
+last_request.json
+antigravity_sample.json

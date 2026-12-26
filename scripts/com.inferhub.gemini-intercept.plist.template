@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.inferhub.gemini-intercept</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/bin/python3</string>
+        <string>__PROXY_DIR__/proxy.py</string>
+    </array>
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PROXY_DIR</key>
+        <string>__PROXY_DIR__</string>
+        <key>INFERHUB_URL</key>
+        <string>__INFERHUB_URL__</string>
+        <key>INFERHUB_MODEL</key>
+        <string>__INFERHUB_MODEL__</string>
+    </dict>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+    <key>StandardOutPath</key>
+    <string>__PROXY_DIR__/proxy.log</string>
+    <key>StandardErrorPath</key>
+    <string>__PROXY_DIR__/proxy.err.log</string>
+</dict>
+</plist>
